@@ -6,7 +6,7 @@ namespace Tyuiu.RakhimzyanovDI.Sprint4.Task1.V21.Lib
     {
         public int Calculate(int[] array)
         {
-            int sumArray = 1   ;
+            int sumArray = 1;
 
             for (int i = 0; i < array.Length; i++) 
             {
